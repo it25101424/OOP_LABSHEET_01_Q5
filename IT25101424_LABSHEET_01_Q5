@@ -1,36 +1,29 @@
-// class demo
-
-public class Demo {
-
-    static void main() {
-        double answer1 = Calculator.square(Calculator.add(Calculator.multiply(3,4) , Calculator.multiply(5,7))) ;
-
-        double answer2 = Calculator.add(Calculator.square(Calculator.add(4,7)),Calculator.square(Calculator.add(8,3))) ;
-
-        System.out.println("answer 1 = " + answer1);
-
-        System.out.println("answer 2 = " + answer2);
-    }
-}
-
-
-//class Calculator
-
-
 public class Calculator {
-    static  double add(double a , double b) {
 
-        return a + b ;
-    }
-    static double multiply ( double a , double b){
+
+        static  double add(double a , double b) {
+
+            return a + b ;
+        }
+        static double multiply ( double a , double b){
 
             return a * b;
         }
 
-    static double square ( double a ) {
+        static double square ( double a ) {
 
-        return Math.pow( a , 2) ;
+            return Math.pow( a , 2) ;
+        }
+
+        static void main() {
+            double answer1 = Calculator.square(Calculator.add(Calculator.multiply(3,4) , Calculator.multiply(5,7))) ;
+
+            double answer2 = Calculator.add(Calculator.square(Calculator.add(4,7)),Calculator.square(Calculator.add(8,3))) ;
+
+            System.out.println("answer 1 = " + answer1);
+
+            System.out.println("answer 2 = " + answer2);
+        }
     }
 
 
-}
